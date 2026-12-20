@@ -15,9 +15,9 @@ I build Mac apps and make short films. [Explore FunnyAI](https://funnyai.ggff.ne
 [下载安装包](https://github.com/Funning0423/MacAudioFocus/releases/latest) · [看演示](https://funnyai.ggff.net/#focus) · Apple 芯片，macOS 14+
 
 **[内存守护](https://github.com/Funning0423/MemoryGuard)**　浏览器占了多少内存？展开应用，逐个查看子进程，也能顺手查网速。  
-[从源码构建](https://github.com/Funning0423/MemoryGuard#build) · [看演示](https://funnyai.ggff.net/#memory) · macOS 14+
+[下载安装包](https://github.com/Funning0423/MemoryGuard/releases/latest) · [看演示](https://funnyai.ggff.net/#memory) · Apple 芯片及 Intel，macOS 14+
 
-前两款的预览安装包尚未经过 Apple 公证。请先阅读对应的兼容性说明和校验步骤。
+以上三款安装包尚未经过 Apple 公证。请先阅读对应的兼容性说明和校验步骤。
 
 ## 打开浏览器就能体验
 
